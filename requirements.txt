@@ -1,0 +1,13 @@
+streamlit
+openai-whisper
+numpy
+pandas
+plotly
+mediapipe
+opencv-python-headless
+streamlit-webrtc
+soundfile
+pydub
+torch
+transformers
+av
